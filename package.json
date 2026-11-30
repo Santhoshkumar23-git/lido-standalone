@@ -1,6 +1,6 @@
 {
   "name": "lido-standalone",
-  "version": "0.0.0-beta-25-dev",
+  "version": "0.0.0-beta-26-dev",
   "description": "Lido standalone",
   "main": "dist/index.cjs.js",
   "module": "dist/index.js",
@@ -10,16 +10,16 @@
   "unpkg": "dist/lido-standalone/lido-standalone.esm.js",
   "exports": {
     ".": {
-      "import": "./dist/lido-standalone/lido-standalone.esm.js",
-      "require": "./dist/lido-standalone/lido-standalone.cjs.js"
+      "import": "./lido-standalone.esm.js",
+      "require": "./dist/index.cjs.js"
     },
     "./my-component": {
       "import": "./dist/components/my-component.js",
       "types": "./dist/components/my-component.d.ts"
     },
     "./loader": {
-      "import": "./loader/index.js",
-      "require": "./loader/index.cjs",
+      "import": "./lido-standalone-loader.js",
+      "require": "./loader/index.cjs.js",
       "types": "./loader/index.d.ts"
     }
   },
@@ -42,6 +42,6 @@
   },
   "license": "MIT",
   "dependencies": {
-    "lido-player": "^0.0.2-beta-25-dev"
+    "lido-player": "^0.0.2-beta-26-dev"
   }
 }
